@@ -1,15 +1,8 @@
-// A registrar system demo
-// File: main.cpp   Version: 1.0      License: AGPLv3
-// Created: Wei Gong open-src@qq.com      2025-12-12
-//
+// Module
+// File: main.cpp  Version: 1.0 License: AGPLv3
+//Created:     2025-12-20 17:39:37
 // Description:
-//     Testing the registrar system
-
-// Change Log:
-//     [v1.1] Wei Gong open-src@qq.com   2025-12-12 17:57:41
-//         * simulating student course registration, viewing course enrollment lists
-//     [v1.2] Wei Gong open-src@qq.com   2025-12-12 18:07:17
-//         * simulating view student schedule
+//
 import registrar;
 import std;
 
